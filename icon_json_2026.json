@@ -63,7 +63,7 @@
   {"month": 11, "date": 9, "image_field": "moon_date_icon", "icon_name": "black_moon.png"},
   {"month": 11, "date": 11, "image_field": "moon_date_icon", "icon_name": "new_moon.png"},
 
-  {"month": 12, "date": 23, "image_field": "moon_date_icon", "icon_name": "moon.png"},
+  {"month": 12, "date": 24, "image_field": "moon_date_icon", "icon_name": "moon.png"},
   {"month": 12, "date": 8, "image_field": "moon_date_icon", "icon_name": "black_moon.png"},
   {"month": 12, "date": 10, "image_field": "moon_date_icon", "icon_name": "new_moon.png"}
 ]
